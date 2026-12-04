@@ -1,5 +1,5 @@
 {
- "key": "d7ff3715",
+ "key": "36fcc8ef",
  "stars": 49,
  "contributions": 822,
  "repos": 32,
@@ -7,7 +7,7 @@
  "languages": [
   [
    "TypeScript",
-   14635395
+   14765510
   ],
   [
    "Kotlin",
@@ -18,20 +18,20 @@
    1268058
   ],
   [
-   "Java",
-   992404
-  ],
-  [
    "SCSS",
    444800
   ],
   [
    "JavaScript",
-   373230
+   373815
   ],
   [
    "Python",
    299924
+  ],
+  [
+   "CSS",
+   209243
   ]
  ],
  "days": [
@@ -532,7 +532,7 @@
    "text": "",
    "fork": false,
    "stars": 0,
-   "language": "Java",
+   "language": "TypeScript",
    "topics": []
   },
   {
