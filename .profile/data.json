@@ -1,7 +1,7 @@
 {
- "key": "6af8b842",
+ "key": "fc4036b3",
  "stars": 50,
- "contributions": 790,
+ "contributions": 793,
  "repos": 32,
  "followers": 27,
  "languages": [
@@ -18,6 +18,10 @@
    1268058
   ],
   [
+   "Rust",
+   938047
+  ],
+  [
    "SCSS",
    444800
   ],
@@ -27,11 +31,7 @@
   ],
   [
    "Python",
-   299924
-  ],
-  [
-   "MDX",
-   266498
+   336883
   ]
  ],
  "days": [
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 6,
     "day": 24,
     "today": true
    },
@@ -338,10 +338,10 @@
   {
    "name": "Atlas",
    "url": "https://github.com/JyotirmoyDas05/Atlas",
-   "text": "",
+   "text": "A Windows and Linux Alternative to Raycast Launcher, built in Rust(formerly tried in C++)",
    "fork": false,
    "stars": 1,
-   "language": "C++",
+   "language": "Rust",
    "topics": []
   },
   {
