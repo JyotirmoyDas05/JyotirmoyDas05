@@ -1,7 +1,7 @@
 {
- "key": "c8e249af",
+ "key": "e5f98208",
  "stars": 50,
- "contributions": 795,
+ "contributions": 798,
  "repos": 32,
  "followers": 27,
  "languages": [
@@ -14,12 +14,12 @@
    7459997
   ],
   [
-   "Go",
-   1268058
+   "Rust",
+   1364832
   ],
   [
-   "Rust",
-   938047
+   "Go",
+   1268058
   ],
   [
    "SCSS",
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 5,
     "day": 25,
     "today": true
    },
