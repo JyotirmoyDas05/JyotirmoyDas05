@@ -1,7 +1,7 @@
 {
- "key": "dd227b94",
+ "key": "8afbcbc2",
  "stars": 50,
- "contributions": 807,
+ "contributions": 790,
  "repos": 32,
  "followers": 27,
  "languages": [
@@ -113,9 +113,13 @@
    {
     "c": 3,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
